@@ -1,0 +1,374 @@
+body {
+  margin: 0;
+  /* max-width: 100vw; */
+  background: linear-gradient(to bottom, #eaf4ff, #cfe8ff);
+  overflow-x: hidden;
+}
+.container {
+  max-width: 100%;
+  height: 100vh;
+  /* background-color: red; */
+}
+.header {
+  height: 15vh;
+  /* border-bottom: 2px solid; */
+
+  /* background-color: green; */
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  font-size: 36px;
+  transition: 2s;
+  color: #1e90ff;
+}
+.header > h3 {
+  animation: header-animation forwards 3s;
+}
+@keyframes header-animation {
+  0% {
+    transition: 2s;
+    /* background-color: red; */
+    transform: translateX(0px);
+    opacity: 0.2;
+  }
+  100% {
+    transition: 2s;
+    /* background-color: blue; */
+    transform: translateX(25%);
+    opacity: 1;
+  }
+}
+hr {
+  width: 50%;
+  animation: line 2s alternate;
+}
+@keyframes line {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 50%;
+  }
+}
+.body {
+  min-height: 85vh;
+  width: 100%;
+  /* background-color: red; */
+  display: flex;
+  flex-direction: column;
+}
+.body > div {
+  min-height: 70vh;
+}
+.timer {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.timer-btn {
+  display: flex;
+}
+.timer-time {
+  font-size: 72px;
+  margin: 2%;
+}
+button {
+  border: none;
+  border-radius: 3px;
+  height: 40px;
+  width: 120px;
+  margin: 10px;
+  transition: 0.3s;
+}
+button:hover {
+  transform: scale(1.2);
+}
+button:active {
+  transform: scale(1);
+}
+.timer-motivation {
+  background-color: #4682b4;
+  color: #ffffff;
+  width: 70%;
+  height: 6em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  font-size: 24px;
+  padding: 0px;
+  flex-wrap: wrap;
+  border-radius: 6px;
+}
+.timer-motivation-animation {
+  animation: motivation forwards 3s;
+}
+.list {
+  background-color: #eaf4ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.last-header {
+  border-bottom: 2px solid #cfe8ff;
+  color: #1e90ff;
+  /* background-color: green; */
+  width: 100%;
+  /* height: 120px; */
+  margin: 0;
+  margin-bottom: 20px;
+}
+.last-header > h2 {
+  width: 40%;
+  font-size: 48px;
+  animation: header-animation forwards 3s;
+}
+.last-task {
+  font-size: 48px;
+}
+.last-content {
+  min-height: 60vh;
+  width: 80%;
+  border: 3px solid #cfe8ff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  /* gap: 4px; */
+  /* justify-items: center; */
+  /* align-items: center; */
+}
+
+.last-content > span {
+  /* background-color: red; */
+  font-size: 24px;
+  padding: 10px;
+  border-radius: 5px;
+}
+input[type="checkbox"] {
+  transform: scale(1.5);
+}
+.motivation {
+  background-color: #4682b4;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.motivation > div {
+  height: 50vh;
+  width: 80%;
+  border: 2px solid #cfe8ff;
+  font-size: 36px;
+  /* line-height: 70px; */
+  flex-wrap: wrap;
+  display: flex;
+  padding: 20px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+.motivational-speech-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+}
+.motivational-speech {
+  display: flex;
+  flex-wrap: wrap;
+}
+.motivational-speech-btn > button {
+  background-color: #ffffff;
+  color: #1e90ff;
+  border: 2px solid #1e90ff;
+  padding: 10px 18px;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.motivational-speech-btn > button:hover {
+  background-color: #1e90ff;
+  color: #ffffff;
+}
+.motivational-speech > h3 {
+  animation: motivation 3s forwards;
+  transition: 0.3s;
+}
+@keyframes motivation {
+  0% {
+    transition: 2s;
+    /* background-color: red; */
+    transform: translateX(-15px);
+    opacity: 0.2;
+  }
+  100% {
+    transition: 2s;
+    /* background-color: blue; */
+    transform: translateX(5%);
+    opacity: 1;
+  }
+}
+h3 {
+  display: flex;
+  flex-wrap: wrap;
+  width: 90%;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  height: 42px;
+  width: 130px;
+  margin: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #cfe8ff, #a7d4ff);
+  color: #1e3a8a;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #a7d4ff, #1e90ff);
+  color: #fff;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+  transform: scale(0.98);
+  background: linear-gradient(135deg, #1e90ff, #4682b4);
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2) inset;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  font-size: 24px;
+  color: purple;
+  margin-bottom: 3px;
+}
+/* media query */
+@media (max-width: 768px) {
+  .header {
+    font-size: 28px;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .header > h3 {
+    font-size: 22px;
+    animation: header-animation-mobile forwards 3s;
+  }
+
+  @keyframes header-animation-mobile {
+    0% {
+      transform: translateX(0);
+      opacity: 0.2;
+    }
+    100% {
+      transform: translateX(5%);
+      opacity: 1;
+    }
+  }
+  .timer-time {
+    font-size: 52px;
+  }
+
+  .timer-btn {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  button {
+    width: 110px;
+    height: 38px;
+    font-size: 14px;
+  }
+
+  .timer-motivation {
+    width: 90%;
+    font-size: 20px;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .last-header > h2 {
+    font-size: 32px;
+    width: 90%;
+    text-align: center;
+  }
+
+  .last-task {
+    font-size: 32px;
+  }
+
+  .last-content {
+    width: 95%;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    padding: 12px;
+  }
+
+  .last-content > span {
+    font-size: 18px;
+  }
+  .last-header > h2 {
+    font-size: 28px;
+    width: 100%;
+    text-align: center;
+    animation: last-header-animation-mobile forwards 3s;
+    margin-bottom: 30px;
+  }
+
+  @keyframes last-header-animation-mobile {
+    0% {
+      transform: translateX(0);
+      opacity: 0.2;
+    }
+    100% {
+      transform: translateX(10%);
+      opacity: 1;
+    }
+  }
+
+  .last-task {
+    font-size: 22px;
+    margin-top: 10px;
+    text-align: center;
+    word-break: break-word;
+    margin-right: 10px;
+  }
+  .motivation > div {
+    width: 95%;
+    font-size: 24px;
+    height: auto;
+    padding: 15px;
+    text-align: center;
+  }
+
+  .motivational-speech-btn {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .motivational-speech-btn > button {
+    width: 100%;
+    max-width: 220px;
+  }
+
+  h3 {
+    font-size: 22px;
+    text-align: center;
+  }
+}
