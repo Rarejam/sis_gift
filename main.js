@@ -14,7 +14,10 @@ const task = document.querySelector(".last-task");
 const timerMotivation = document.querySelector(".timer-motivation-text");
 
 let currentMotivation = 0;
-let countdown = 600;
+
+let savedTime = localStorage.getItem("timer");
+let countdown = savedTime ? parseInt(savedTime) : 600;
+
 let interval = null;
 let taskValue = 0;
 task.textContent = "0% complete";
@@ -80,10 +83,25 @@ resetTimer.addEventListener("click", () => {
   timerContainer.append(startTimer);
 });
 
+let savedJuzs = JSON.parse(localStorage.getItem("juzs")) || [];
+savedJuzs.forEach((checked, i) => {
+  if (juzs[i]) {
+    juzs[i].checked = checked;
+    if (checked) {
+      taskValue += (1 / 30) * 100;
+    }
+  }
+});
+task.textContent = taskValue.toFixed(2) + "% complete";
+
 clearJuzBtn.addEventListener("click", () => {
   juzs.forEach((juz) => {
     juz.checked = false;
   });
+  localStorage.setItem(
+    "juzs",
+    JSON.stringify(Array.from(juzs).map((j) => j.checked))
+  );
 });
 
 juzs.forEach((juz) => {
@@ -96,6 +114,11 @@ juzs.forEach((juz) => {
     }
     //toFixed makes sure it doesnt give us weird decimals like 2.999999
     task.textContent = taskValue.toFixed(2) + "% complete";
+
+    localStorage.setItem(
+      "juzs",
+      JSON.stringify(Array.from(juzs).map((j) => j.checked))
+    );
   });
 });
 
@@ -103,4 +126,8 @@ selectJuzBtn.addEventListener("click", () => {
   juzs.forEach((juz) => {
     juz.checked = true;
   });
+  localStorage.setItem(
+    "juzs",
+    JSON.stringify(Array.from(juzs).map((j) => j.checked))
+  );
 });
